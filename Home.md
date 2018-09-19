@@ -29,8 +29,7 @@ option h
 Description
 
 h-Prints out nc help.
-
- Add a custom footer
+![](https://github.com/ramyadesh/unix/blob/master/final.png)
 
 Output explanation
 nc.openbsd b :
