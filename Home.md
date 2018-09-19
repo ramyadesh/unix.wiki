@@ -32,3 +32,5 @@ h-Prints out nc help.
 
  Add a custom footer
 
+Output explanation
+nc.openbsd b :
